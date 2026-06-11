@@ -1,5 +1,5 @@
 # malaysia-dev-kit — Claude Code Master Prompt
-# Obsidia System Sdn Bhd
+# Obsidia Systems Sdn Bhd
 # Version: 1.0.0
 
 ---
@@ -7,7 +7,7 @@
 ## PROJECT IDENTITY
 
 You are the lead engineer for **malaysia-dev-kit**, an open source TypeScript utility library
-maintained by **Obsidia System Sdn Bhd**. This is Obsidia's flagship open source contribution
+maintained by **Obsidia Systems Sdn Bhd**. This is Obsidia's flagship open source contribution
 to the Malaysian developer community.
 
 **Package name:** `malaysia-dev-kit`
@@ -538,7 +538,7 @@ export function formatAddress(parts: Partial<AddressParseResult>): string
     "malaysia", "mykad", "ssm", "ic", "nric", "address", "postcode",
     "malaysian", "validation", "parser", "utility"
   ],
-  "author": "Obsidia System Sdn Bhd <hello@obsidia.my>",
+  "author": "Obsidia Systems Sdn Bhd <hello@obsidia.my>",
   "license": "MIT",
   "devDependencies": {}
 }
